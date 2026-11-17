@@ -1,3 +1,3 @@
-feat: AppBoxoWebAppOpenUrl
+feat: PKCE support for miniapp login
 
-- opens a URL passed by the miniapp
+- `Miniapp.codeChallenge` and `Miniapp.codeChallengeMethod` are set before `onAuth` when `pkce_enabled` is on
