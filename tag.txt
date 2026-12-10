@@ -1,3 +1,5 @@
-feat: PKCE support for miniapp login
+feat: location request, inspectable WebView, camera/microphone permissions
 
-- `Miniapp.codeChallenge` and `Miniapp.codeChallengeMethod` are set before `onAuth` when `pkce_enabled` is on
+- AppBoxoWebAppRequestLocation: request location permission without returning geodata
+- `Config.isInspectable`: enables WKWebView inspectability on iOS 16.4+
+- AppBoxoWebAppRequestCameraPermission / AppBoxoWebAppRequestMicrophonePermission with settings toggles
